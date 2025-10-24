@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffcb05" />
+    <meta name="description" content="Atrapa pokemones." />
+
+    <title>Pokémon Capture</title>
+
+    <!-- Fuente opcional -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+
+  <body class="bg-gray-100 text-gray-900 font-sans">
+    <noscript>Esta aplicación requiere JavaScript.</noscript>
+
+    <div id="root">
+      <div class="min-h-screen flex items-center justify-center">
+        <div class="text-center animate-pulse">
+          <img
+            src="/pokeball.png"
+            alt="Pokeball"
+            width="80"
+            class="mx-auto mb-4"
+          />
+          <p class="text-lg font-bold">Cargando Pokémon Capture...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- App React -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
